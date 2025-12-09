@@ -1,0 +1,58 @@
+c:\users\user\documents\visual studio 2010\Projects\Head_Coffee\Head_Coffee\bin\Debug\Head_Coffee.exe
+c:\users\user\documents\visual studio 2010\Projects\Head_Coffee\Head_Coffee\bin\Debug\Head_Coffee.pdb
+c:\users\user\documents\visual studio 2010\Projects\Head_Coffee\Head_Coffee\bin\Debug\Head_Coffee.xml
+c:\users\user\documents\visual studio 2010\Projects\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.employees.resources
+c:\users\user\documents\visual studio 2010\Projects\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.items.resources
+c:\users\user\documents\visual studio 2010\Projects\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.login.resources
+c:\users\user\documents\visual studio 2010\Projects\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.manager_main_interface.resources
+c:\users\user\documents\visual studio 2010\Projects\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.Resources.resources
+c:\users\user\documents\visual studio 2010\Projects\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.vbproj.GenerateResource.Cache
+c:\users\user\documents\visual studio 2010\Projects\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.exe
+c:\users\user\documents\visual studio 2010\Projects\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.xml
+c:\users\user\documents\visual studio 2010\Projects\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.pdb
+c:\users\user\documents\visual studio 2010\Projects\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.menu_casher_interface.resources
+E:\Cafee_Head\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.exe
+E:\Cafee_Head\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.xml
+E:\Cafee_Head\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.pdb
+E:\Cafee_Head\Head_Coffee\Head_Coffee\bin\Debug\Head_Coffee.exe
+E:\Cafee_Head\Head_Coffee\Head_Coffee\bin\Debug\Head_Coffee.pdb
+E:\Cafee_Head\Head_Coffee\Head_Coffee\bin\Debug\Head_Coffee.xml
+E:\Cafee_Head\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.employees.resources
+E:\Cafee_Head\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.items.resources
+E:\Cafee_Head\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.login.resources
+E:\Cafee_Head\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.manager_main_interface.resources
+E:\Cafee_Head\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.menu_casher_interface.resources
+E:\Cafee_Head\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.Resources.resources
+E:\Cafee_Head\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.vbproj.GenerateResource.Cache
+E:\Cafee_Head\Head_Coffee\Head_Coffee\bin\Debug\Caffee_DB.sdf
+E:\Cafee_Head\Head_Coffee\Head_Coffee\bin\Debug\Head_Coffee.exe.config
+E:\Head_Coffee\Head_Coffee\bin\Debug\Head_Coffee.exe.config
+E:\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.exe
+E:\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.xml
+E:\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.pdb
+E:\Head_Coffee\Head_Coffee\bin\Debug\Caffee_DB.sdf
+E:\Head_Coffee\Head_Coffee\bin\Debug\Head_Coffee.exe
+E:\Head_Coffee\Head_Coffee\bin\Debug\Head_Coffee.pdb
+E:\Head_Coffee\Head_Coffee\bin\Debug\Head_Coffee.xml
+E:\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.employees.resources
+E:\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.items.resources
+E:\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.login.resources
+E:\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.manager_main_interface.resources
+E:\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.menu_casher_interface.resources
+E:\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.Resources.resources
+E:\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.vbproj.GenerateResource.Cache
+D:\Head_Coffee\Head_Coffee\bin\Debug\Head_Coffee.exe.config
+D:\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.exe
+D:\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.xml
+D:\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.pdb
+D:\Head_Coffee\Head_Coffee\bin\Debug\Caffee_DB.sdf
+D:\Head_Coffee\Head_Coffee\bin\Debug\Head_Coffee.exe
+D:\Head_Coffee\Head_Coffee\bin\Debug\Head_Coffee.pdb
+D:\Head_Coffee\Head_Coffee\bin\Debug\Head_Coffee.xml
+D:\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.employees.resources
+D:\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.items.resources
+D:\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.login.resources
+D:\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.manager_main_interface.resources
+D:\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.menu_casher_interface.resources
+D:\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.Resources.resources
+D:\Head_Coffee\Head_Coffee\obj\x86\Debug\Head_Coffee.vbproj.GenerateResource.Cache

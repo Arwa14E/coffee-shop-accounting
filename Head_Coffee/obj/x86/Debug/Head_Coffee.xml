@@ -1,0 +1,400 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+Head_Coffee
+</name>
+</assembly>
+<members>
+<member name="T:Head_Coffee.Caffee_DBDataSet3.Item_DrowDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet3.Item_DrowRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet3.Item_DrowRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet3">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet3TableAdapters.Item_DrowTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet3TableAdapters.TableAdapterManager.UpdateUpdatedRows(Head_Coffee.Caffee_DBDataSet3,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet3TableAdapters.TableAdapterManager.UpdateInsertedRows(Head_Coffee.Caffee_DBDataSet3,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet3TableAdapters.TableAdapterManager.UpdateDeletedRows(Head_Coffee.Caffee_DBDataSet3,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet3TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet3TableAdapters.TableAdapterManager.UpdateAll(Head_Coffee.Caffee_DBDataSet3)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet3TableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet3TableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet3TableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet6.Item_GraphicsDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet6.Item_GraphicsRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet6.Item_GraphicsRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet6">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet6TableAdapters.Item_GraphicsTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet6TableAdapters.TableAdapterManager.UpdateUpdatedRows(Head_Coffee.Caffee_DBDataSet6,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet6TableAdapters.TableAdapterManager.UpdateInsertedRows(Head_Coffee.Caffee_DBDataSet6,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet6TableAdapters.TableAdapterManager.UpdateDeletedRows(Head_Coffee.Caffee_DBDataSet6,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet6TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet6TableAdapters.TableAdapterManager.UpdateAll(Head_Coffee.Caffee_DBDataSet6)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet6TableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet6TableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet6TableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet2.Item_CoffeeDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet2.Item_CoffeeRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet2.Item_CoffeeRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet2">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet2TableAdapters.Item_CoffeeTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet2TableAdapters.TableAdapterManager.UpdateUpdatedRows(Head_Coffee.Caffee_DBDataSet2,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet2TableAdapters.TableAdapterManager.UpdateInsertedRows(Head_Coffee.Caffee_DBDataSet2,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet2TableAdapters.TableAdapterManager.UpdateDeletedRows(Head_Coffee.Caffee_DBDataSet2,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet2TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet2TableAdapters.TableAdapterManager.UpdateAll(Head_Coffee.Caffee_DBDataSet2)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet2TableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet2TableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet2TableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet5.Item_GraphicsDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet5.Item_GraphicsRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet5.Item_GraphicsRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet5">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet5TableAdapters.Item_GraphicsTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet5TableAdapters.TableAdapterManager.UpdateUpdatedRows(Head_Coffee.Caffee_DBDataSet5,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet5TableAdapters.TableAdapterManager.UpdateInsertedRows(Head_Coffee.Caffee_DBDataSet5,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet5TableAdapters.TableAdapterManager.UpdateDeletedRows(Head_Coffee.Caffee_DBDataSet5,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet5TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet5TableAdapters.TableAdapterManager.UpdateAll(Head_Coffee.Caffee_DBDataSet5)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet5TableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet5TableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet5TableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="P:Head_Coffee.My.Resources.Resources.ResourceManager">
+	<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member><member name="P:Head_Coffee.My.Resources.Resources.Culture">
+	<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member><member name="P:Head_Coffee.My.Resources.Resources.BACKGRAUND">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:Head_Coffee.My.Resources.Resources.head_coffee_logo">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="T:Head_Coffee.My.Resources.Resources">
+	<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet1.Item_SweetDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet1.Item_SweetRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet1.Item_SweetRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet1">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet1TableAdapters.Item_SweetTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet1TableAdapters.TableAdapterManager.UpdateUpdatedRows(Head_Coffee.Caffee_DBDataSet1,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet1TableAdapters.TableAdapterManager.UpdateInsertedRows(Head_Coffee.Caffee_DBDataSet1,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet1TableAdapters.TableAdapterManager.UpdateDeletedRows(Head_Coffee.Caffee_DBDataSet1,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet1TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet1TableAdapters.TableAdapterManager.UpdateAll(Head_Coffee.Caffee_DBDataSet1)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet1TableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet1TableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet1TableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet4.CasherDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet4.CasherRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet4.CasherRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet4">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet4TableAdapters.CasherTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet4TableAdapters.TableAdapterManager.UpdateUpdatedRows(Head_Coffee.Caffee_DBDataSet4,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet4TableAdapters.TableAdapterManager.UpdateInsertedRows(Head_Coffee.Caffee_DBDataSet4,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet4TableAdapters.TableAdapterManager.UpdateDeletedRows(Head_Coffee.Caffee_DBDataSet4,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet4TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet4TableAdapters.TableAdapterManager.UpdateAll(Head_Coffee.Caffee_DBDataSet4)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet4TableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet4TableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet4TableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet7.BillsDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet7.BillsRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet7.BillsRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet7">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet7TableAdapters.BillsTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet7TableAdapters.TableAdapterManager.UpdateUpdatedRows(Head_Coffee.Caffee_DBDataSet7,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet7TableAdapters.TableAdapterManager.UpdateInsertedRows(Head_Coffee.Caffee_DBDataSet7,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet7TableAdapters.TableAdapterManager.UpdateDeletedRows(Head_Coffee.Caffee_DBDataSet7,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet7TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:Head_Coffee.Caffee_DBDataSet7TableAdapters.TableAdapterManager.UpdateAll(Head_Coffee.Caffee_DBDataSet7)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet7TableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet7TableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:Head_Coffee.Caffee_DBDataSet7TableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member>
+</members>
+</doc>
